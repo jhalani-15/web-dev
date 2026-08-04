@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .conatiner{
+        display: flex;
+
+       }
+       #left{        height: 100px;
+    width: 100px;
+     padding: 2px;
+        margin: 2px; 
+        border: 5px solid black;
+        display: flex;
+        flex-direction: column;
+
+       }
+       #right{
+                height: 100px;
+    width: 100px;
+     padding: 2px;
+        margin: 2px; 
+        border: 5px solid black;
+       }
+        img
+
+        {
+            height: 100px;
+            width: 100px;
+            padding: 2px;
+        margin: 2px; 
+        border: 5px solid black;
+        }
+        p{
+     
+        border: 5px solid black;
+        }
+        @media(max-width:640px){
+            .conatiner{
+                flex-direction: row;
+            }
+        }
+       
+            
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <p id="left">text1</p>
+            <p id="right">text2</p>
+        </div>
+        <div class="box" id="box2"><img src="image.png" alt=""></div>
+    </div>
+</body>
+</html>

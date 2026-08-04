@@ -1,0 +1,41 @@
+.container{
+    height: 100vh;
+    width: 100vw;
+background: #0813A1;
+background: linear-gradient(315deg, #0813A1, #6EC6C8);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.box{
+     height: 410px;
+    width: 300px;
+    border-radius: 25px; 
+background: #E9E9E9;
+background: linear-gradient(315deg, #E9E9E9, #DEDEDE);
+display: flex;
+flex-direction: column;
+text-align: center;
+
+}
+#iamge1{
+    border-top-left-radius:25px ;
+    border-top-right-radius: 25px;
+}
+h2{
+    font-size: medium;
+}
+button{
+    background-color: #0813A1;
+    color: aliceblue;
+    box-shadow: #0813
+}
+.plan{
+    width: 80%;
+    height: 10%;
+    margin-left: 10%;
+    background-color: cornflowerblue;
+    border-radius: 5px;
+    font-size: medium;
+
+}

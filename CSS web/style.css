@@ -1,0 +1,23 @@
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    transition:all 2s linear 1s
+
+}
+p
+{
+    font-size: larger;
+}
+.box:hover{
+    /* transform: rotate(45deg); */
+    /* transform: scale(7); */
+    /* transform: skew(45deg); */
+    transform: translate(8px,4px);
+
+}

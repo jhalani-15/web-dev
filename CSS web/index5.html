@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            margin: 10px;
+        }
+        div{
+            border: 1px solid black;
+        }
+        /* .i2{ */
+             /* position: relative;
+            top: 100px;
+            left: 50px;
+            right: 20px; */
+            /* position: absolute;
+            top: 100px;
+            left: 50px; */
+        /* /
+       
+        } */
+        .container{
+            position: relative;
+            height: 8000px;
+            background-color: blanchedalmond;
+        }
+        .i4{
+            position: fixed;
+        }
+        .i3{
+            position: sticky;
+            top: 100px;
+        }
+        .box{
+            background-color: aquamarine ;
+            height: 600px;
+        }
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <img src="image.png" alt="poster1" width="300px" height="300px" class="i1">
+         <img src="image2.png" alt="poster2" width="300px" height="300px" class="i2">
+          <img src="image3.png" alt="poster3" width="300px" height="300px" class="i3">
+           <img src="image.png" alt="poster4" width="300px" height="300px" class="i4">
+
+     </div>
+     <div class="box"></div>
+</body>
+</html>
