@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    height: 100vh;
+    width: 100%;
+      justify-content: center;
+  align-items: center;
+  background-color: #272626;
+  color: #ffff;
+ 
+}
+#info{
+    text-decoration: none;
+       color: rgb(65, 65, 65);
+font-size: 1rem;
+   border-radius: 8px; 
+       padding: 6px 17px;
+           border: 2px solid #454545;
+}
+#home{
+    text-decoration: none;
+    font-size: 1rem;
+       color: rgb(65, 65, 65);
+        border-radius: 8px; 
+       padding: 6px 17px;
+       border: 2px solid #454545;}
+       #acc{
+    text-decoration: none;
+    font-size: 1rem;
+       color: rgb(65, 65, 65);
+        border-radius: 8px; 
+       padding: 6px 17px;
+       border: 2px solid #454545;
+}
+.content{
+  
+    display: flex;
+/* width: 60%; 
+ margin: 0 auto; */
+   
+    margin-top: 6rem;
+    align-items: center;
+    justify-content: center;
+    background-color: #d7d4d4;
+    gap: 5rem;
+    margin: 1.7rem;
+    padding: 0.34rem;
+        font-family: 'Times New Roman', Times, serif;}
+        .center{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+       height: 70vh;
+        }
+        #banner{
+            gap: 1rem;
+            padding: 1rem;
+            font-size: 1.5rem;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            align-items: center;
+            justify-content: center;
+        }
+        #clock{
+            font-size: 40px;
+            padding: 20px 50px;
+            margin-top: 5px;
+            background-color: orange;
+            border-radius: 10px;
+        }
