@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  
+background: #020024;
+background: radial-gradient(circle, rgb(4, 1, 58) 0%, rgba(9, 9, 121, 1) 35%, rgba(7, 43, 144, 1) 46%, rgba(5, 88, 173, 1) 60%, rgba(0, 212, 255, 1) 100%);
+
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0, auto;
+    padding: 4rem;
+    margin-top: 3rem;
+}
+img{
+    height: 250px;
+    width: 250px;
+    border-radius: 2.3rem;
+}
+.dice{
+    display: flex;
+   flex-direction: column;
+   padding: 2rem;
+}
+.p1{
+padding: 1rem;
+font-size: 2rem;
+color: #c32ce9;
+font-weight: 300;
+font-family: 'Times New Roman', Times, serif;
+text-align: center;
+}
+.p2{
+    text-align: center;
+color: #3D8BFF;
+padding: 1rem;
+font-size: 2rem;
+font-weight: 300;
+font-family: 'Times New Roman', Times, serif;
+}
+button{
+    /* padding: 0.24rem; */
+    height: 60px;
+    width: 180px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    text-align: center;
+    font-size: 1.7rem;
+    margin: 0 auto;
+    gap: 4rem;
+    /* margin-top: 3rem; */
+background: linear-gradient(135deg, #00c6ff, #7b2ff7);
+/* background: #6c5ce7; */
+border-radius: 1rem;
+color: white;
+
+}
+.header{
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+  
+    margin-top: 2rem;
+
+}
+.dice {
+    perspective: 800px;
+}
+
+.roll {
+    animation: diceRoll 1s ease-in-out;
+}
+
+@keyframes diceRoll {
+    0% {
+        transform: rotateX(0) rotateY(0);
+    }
+
+    30% {
+        transform: rotateX(180deg) rotateY(120deg);
+    }
+
+    60% {
+        transform: rotateX(360deg) rotateY(300deg);
+    }
+ 
+    100% {
+        transform: rotateX(540deg) rotateY(360deg);
+    } 
+}
